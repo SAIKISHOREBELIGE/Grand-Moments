@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact - Grand Moments</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+     <link rel="icon" type="png" href="Images/GM-favicon.png">
+
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+    <link rel="stylesheet" href="CSS/contact.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="images/Logo.png" alt="Grand Moments">
+        </a>
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html" class="active">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li class="dropdown">
+
+                <a href="services.html">
+                    Services
+                    <i class="fa-solid fa-angle-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+
+                    <li><a href="services.html#wedding">Wedding</a></li>
+
+                    <li><a href="services.html#birthday">Birthday</a></li>
+
+                    <li><a href="services.html#corporate">Corporate</a></li>
+
+                    <li><a href="services.html#concert">Concert</a></li>
+
+                </ul>
+
+            </li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+
+        <div class="nav-right" id="userSection">
+
+            <a href="login.html" class="btn" id="signInBtn">
+                Sign In
+            </a>
+
+            <i class="fa-solid fa-bars menu" id="menuBtn"></i>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<section class="contact-hero">
+
+    <div class="contact-overlay"></div>
+
+    <div class="contact-content">
+
+        <span>GET IN TOUCH</span>
+
+        <h1>Contact Us</h1>
+
+        <p>
+            We'd love to hear about your dream event.
+            Let's create unforgettable memories together.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="contact-section">
+
+   
+    <div class="contact-info">
+
+        <h2>Let's Talk</h2>
+
+        <p>
+            Have questions? Need a custom event package?
+            Contact our team anytime.
+        </p>
+
+        <div class="info">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div>
+
+                <h4>Address</h4>
+
+                <p>Hyderabad, Telangana, India</p>
+
+            </div>
+
+        </div>
+
+        <div class="info">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <div>
+
+                <h4>Phone</h4>
+
+                <p>+91 98765 43210</p>
+
+            </div>
+
+        </div>
+
+        <div class="info">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <div>
+
+                <h4>Email</h4>
+
+                <p>info@grandmoments.com</p>
+
+            </div>
+
+        </div>
+
+        <div class="social-icons">
+
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+        </div>
+
+    </div>
+
+
+    <div class="contact-form">
+<form id="contactForm">
+
+    <input type="text" id="fullName" placeholder="Full Name">
+
+    <input type="email" id="email" placeholder="Email Address">
+
+    <input type="tel" id="phone" placeholder="Phone Number">
+
+    <input type="text" id="eventType" placeholder="Event Type">
+
+    <textarea id="message" rows="6" placeholder="Your Message"></textarea>
+
+    <button type="submit" class="btn">Send Message</button>
+
+</form>
+
+    </div>
+
+</section>
+
+<section class="map">
+
+<iframe
+src="https://www.google.com/maps?q=Hyderabad&output=embed"
+loading="lazy">
+</iframe>
+
+</section>
+
+
+    <div class="copyright">
+
+        © 2026 Grand Moments. All Rights Reserved. -DesignedBY: SAIKISHORE BELIGE
+
+    </div>
+
+<div id="popup" class="popup"></div>
+
+<script src="JS/script.js" defer></script>
+<script src="JS/auth.js" defer></script>
+<script src="JS/contact.js" defer></script>
+<script src="JS/popup.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,308 @@
+html{
+    scroll-behavior:smooth;
+}
+
+@media (max-width:768px){
+
+    .nav-links{
+
+        display:none;
+
+    }
+     .nav-links.show{
+        display:flex;
+        flex-direction:column;
+        position:absolute;
+        top:85px;
+        left:0;
+        width:100%;
+        background:#0F172A;
+        padding:20px 0;
+        gap:20px;
+        text-align:center;
+        z-index:999;
+    }
+
+    .search-icon{
+
+        display:none;
+
+    }
+
+    .menu{
+
+        display:block;
+
+    }
+
+    .logo img{
+
+        width:150px;
+
+    }
+
+    .navbar{
+
+        padding:0 5%;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .hero{
+        height:auto;
+        min-height:calc(100vh - 85px);
+        padding:30px 15px;
+    }
+
+    .hero-content{
+        padding:25px;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+
+    .search-box{
+        flex-direction:column;
+        gap:15px;
+        border-radius:20px;
+        padding:20px;
+    }
+
+    .search-box i{
+        display:none;
+    }
+
+    .search-box input{
+        width:100%;
+        text-align:center;
+    }
+
+    .search-box button{
+        width:100%;
+    }
+}
+
+
+
+/* About & Services Responsie*/
+
+
+@media(max-width:768px){
+
+
+.about-content h1{
+
+    font-size:42px;
+
+}
+
+.about-content p{
+
+    font-size:17px;
+
+}
+
+.about{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+    gap:40px;
+
+}
+
+.about-text{
+
+    order:2;
+
+}
+
+.about-image{
+
+    order:1;
+
+}
+
+.about-text h2{
+
+    font-size:34px;
+
+}
+
+
+.mission{
+
+    grid-template-columns:1fr;
+
+}
+
+.mission-card{
+
+    padding:30px;
+
+}
+
+
+.stats{
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+.stat h2{
+
+    font-size:38px;
+
+}
+
+.team-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.about-cta h2{
+
+    font-size:34px;
+
+}
+
+
+.service-section{
+
+    grid-template-columns:1fr;
+
+    gap:40px;
+
+    text-align:center;
+
+}
+
+.reverse{
+
+    direction:ltr;
+
+}
+
+.service-text{
+
+    order:2;
+
+}
+
+.service-image{
+
+    order:1;
+
+}
+
+.service-text h2{
+
+    font-size:34px;
+
+}
+
+.service-text ul{
+
+    padding:0;
+
+}
+
+.service-text li{
+
+    list-style:none;
+
+}
+
+}
+
+
+/*contact responsive*/
+
+@media(max-width:768px){
+
+.contact-content h1{
+
+    font-size:42px;
+
+}
+
+.contact-content p{
+
+    font-size:16px;
+
+}
+
+.contact-section{
+
+    grid-template-columns:1fr;
+
+    gap:40px;
+
+}
+
+.contact-info{
+
+    text-align:center;
+
+}
+
+.info{
+
+    justify-content:center;
+
+}
+
+.social-icons{
+
+    justify-content:center;
+
+}
+
+}
+
+
+/*Login and Registration Responsive */
+
+@media(max-width:768px){
+
+.auth{
+
+    grid-template-columns:1fr;
+
+     height:auto;
+
+    min-height:100vh;
+
+}
+
+.auth-image{
+
+    display:none;
+
+}
+
+.auth-form{
+
+    padding:30px 25px;
+
+}
+
+.auth-form h2{
+
+    font-size:36px;
+
+}
+
+}
