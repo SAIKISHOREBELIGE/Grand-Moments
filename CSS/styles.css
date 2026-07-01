@@ -190,7 +190,7 @@ header{
     height:calc(100vh - 85px);
     margin-top:85px;
 
-    background-image:url("../images/Hero.jpg");
+    background-image:url("../Images/Hero.jpg");
     background-size:cover;
     background-position:center;
     background-repeat:no-repeat;
